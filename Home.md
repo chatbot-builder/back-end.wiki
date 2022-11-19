@@ -13,7 +13,7 @@
 | Method | 기능 | URL  |
 | ----- |  ---- | ---- |
 | PUT |  시나리오 수정 (플로우 차트에서 저장 클릭 시)| /scenarios/:idx|
-| POST |  시나리오 수정 (플로우 차트에서 저장 클릭 시)| /scenarios/:idx|
+| DELETE |  노드 삭제 | |
 
 
 <br/>
