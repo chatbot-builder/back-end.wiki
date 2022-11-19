@@ -5,8 +5,8 @@
 | Method | 기능 | URL  |
 | ----- |  ---- | ---- |
 | GET |  | /game/trending |
-| POST |  | /game/search |
-| DELETE |  | /game/save|
+| POST |  |  |
+| DELETE |  | |
 
 <br/>
 
@@ -21,7 +21,3 @@
 | ----- |  ---- | ---- |
 
 <br/>
-
-**로그인/회원가입**
-| Method | 기능 | URL  |
-
